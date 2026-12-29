@@ -1,0 +1,10 @@
+name: ara5930
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fairs & Selling the Harvest Planner — Planner for the street fair and produce stall (ARA 5930, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5930:
+    main: src/main.cr
