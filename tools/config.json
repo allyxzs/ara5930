@@ -1,0 +1,33 @@
+{
+ "n": 5930,
+ "name": "Fairs & Selling the Harvest Planner",
+ "function": "Planner for the street fair and produce stall",
+ "palette": "#bd93f9",
+ "layout": "rows",
+ "port": 59300,
+ "defaults": [
+  32.0,
+  8.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned fair and sales tasks",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 46 l8-24 h60 l8 24 M22 46 a10 10 0 0 0 20 0 a10 10 0 0 0 18 0 a10 10 0 0 0 18 0 a10 10 0 0 0 20 0 M30 62 v38 M90 62 v38 M30 82 h60\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
